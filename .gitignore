@@ -1,0 +1,12 @@
+# Laravel
+/src/vendor
+/src/.env
+/src/storage/*.key
+/src/storage/logs
+/src/storage/framework
+/src/bootstrap/cache
+
+# OS
+.DS_Store
+.idea
+.vscode
